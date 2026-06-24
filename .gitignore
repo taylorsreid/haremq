@@ -137,3 +137,11 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# scratch file
+scratch.ts
+
+# sqlite databases
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

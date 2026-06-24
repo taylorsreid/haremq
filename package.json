@@ -1,0 +1,16 @@
+{
+  "name": "haretq",
+  "module": "index.ts",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "type": "module",
+  "dependencies": {
+    "app-root-path": "^3.1.0",
+    "kysely": "^0.28.9",
+    "kysely-bun-sqlite": "^0.4.0"
+  }
+}

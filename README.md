@@ -1,2 +1,2 @@
-# HareJoQu
-A multithreaded job queue for the Bun runtime.
+# HareTQ
+A multithreaded task queue for the Bun runtime.
